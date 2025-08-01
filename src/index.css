@@ -11,3 +11,21 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.navbar{
+  margin-top: -1rem;
+  display: flex;
+  column-gap: 1rem;
+  background-color: antiquewhite;
+  padding: 10px;
+  align-content: end;
+}
+
+a{
+  text-decoration:solid;
+  color: black;
+  font-weight: 600;
+}
+a:hover{
+  color: rgb(199, 129, 129);
+}
